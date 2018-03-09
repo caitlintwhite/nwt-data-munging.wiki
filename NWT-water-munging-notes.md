@@ -12,12 +12,12 @@
 Answer: Because they were copied down (repeated values), but secchi depth is constant throughout water column for each day/site
 
 ## Limno notes from KL on the standardized "core" dataset:
-we have tried to start standardizing in 2014 (Inlet, outlet, 0m, 3, 9m, for GL4). 
+We have tried to start standardizing in 2014 (Inlet, outlet, 0m, 3, 9m, for GL4). 
 
 As a reminder here's a list of the samples we collect for water chem: 
-• GL4 (inlet, outlet, surface, 3m and 9m) for phytoplankton, DOC, nutrients and Chlorophyll-a; 6 consecutive visits after ice-off
-• GL1 (surface, 3m, 6m) for phytoplankton, DOC, nutrients and Chlorophyll-a;  every other Thursday for  4 visits after ice-off
-• Albion (inlet, surface, 3m, 12m) for phytoplankton, DOC, nutrients and Chlorophyll-a;  every other Thursday for  4 visits after ice-of.
+* GL4 (inlet, outlet, surface, 3m and 9m) for phytoplankton, DOC, nutrients and Chlorophyll-a; 6 consecutive visits after ice-off
+* GL1 (surface, 3m, 6m) for phytoplankton, DOC, nutrients and Chlorophyll-a;  every other Thursday for  4 visits after ice-off
+* Albion (inlet, surface, 3m, 12m) for phytoplankton, DOC, nutrients and Chlorophyll-a;  every other Thursday for  4 visits after ice-of.
 
 We also take "water quality measurements" with a YSI for temp, DO, pH, conductivity, specific conductance and measure PAR using a Li-Cor Quantum sensor (LI-192)
 
