@@ -3,6 +3,10 @@
 ## Water chemistry
 * Nel and Diane's water chemsitry datasets overlap in lake surface and outlet at GL4. How similar are those values?
 
+Some feedback from CR (3/15) on combining datasets:
+
+- Your description, "The outlet samples were collected by both groups in the summer months (Jun - Oct). The Caine lake samples are ones collected from just below the ice in winter months (Nov - May), whereas the McKnight lake samples were only collected in summer and at various depths (see above)" suggests that the lake samples should not be combined, while the outlet samples sound potentially compatible; what's strange is that both the lake and the outlet samples show that the McKnight data are less variable and have lower absolute values for all quantiles, suggesting differences in callibration and stability of measurements; using both datasets to inform an analysis will require some modeling, as your graphics clearly show 
+
 ## Water quality
 * What is sampling frequency of data at different depths?
 
