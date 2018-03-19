@@ -1,7 +1,7 @@
 # Some notes on Green Lakes Valley dataset merging and cleaning
 
 ## Water chemistry
-* Nel and Diane's water chemsitry datasets overlap in lake surface and outlet at GL4. How similar are those values?
+* Nel and Diane's water chemistry datasets overlap in lake surface and outlet at GL4. How similar are those values?
 
 Some feedback from CR (3/15) on combining datasets:
 
@@ -25,8 +25,9 @@ As a reminder here's a list of the samples we collect for water chem:
 
 We also take "water quality measurements" with a YSI for temp, DO, pH, conductivity, specific conductance and measure PAR using a Li-Cor Quantum sensor (LI-192)
 
-**Round 2 To Do** (feedback from KS 3/19/18):
-Needed generally:
+## Round 2 To Do (feedback from KS 3/19/18):
+
+**Needed generally**:
 1. QA Procedure for "Level 1" data (raw data)
 * Algorithms or automated checks for screening outliers (consult outside sources for best practices)
 * Data viz for QA (consult outside sources for best practices, e.g. EDI)
@@ -35,7 +36,7 @@ Needed generally:
 * Automate any calculations made off of primary data (e.g. is pH calculated from H+ concentrations?)
 * Vizualize data summaries
 
-Considerations in all the above:
+**Considerations in all the above**:
 * Need a "master" dataset: contains things measured over the long-term, (fairly) consistently (e.g. pair down to 10 covariates). ID which measurements, at which sites, and at which depths. Moving forward, these records would have precedence in being pushed through data QA, metadata creation, and uploading to NWT website and EDI.
     * What's not measured consistently through time should be stored in a dataset separate from the "core" data (e.g. keep in a supplemental or experimental dataset)
 * Need to detach PI names from datasets. What's measured will stay consistent, but who measures it may change so better to have NWT core (signature) datasets unassociated with specific people
