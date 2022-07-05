@@ -23,3 +23,8 @@ aims: similar to temp data, read in raw-ish annual ppt (probably in jan of the f
 ### 5. final report and dat out
 - summarize trends (try to match what ML used to make, e.g. # ppt days, monthlies and annual trends)
 - final data to publish on EDI
+
+
+#### options
+- 'snotelr' is an R package to dynamically read in snotel data.. however, it does not download data with flagging. it does download data with site info, which is nice.
+- 'amerifluxr' similarly dynamically reads ameriflux data.. but process seems not too much better than requesting static files if only infilling once per year (multi-step code process to get from downloaded zip to actual data frame in environment via amerifluxr.. similarly flagging may not be there).
