@@ -21,9 +21,13 @@ Flag    Name                Description
 
 
 # GHCNd 
-Many 3 domains of flags, best to look at the doc online: https://docs.opendata.aws/noaa-ghcn-pds/readme.html. In attribute column, will see string of 3- or 4-comma separated values. If 4 are present, 4th is time of observation. First three (and in some cases only three present) are the M-, Q- and S-flags.
+
+3 domains of many flags, best to look at the doc online: https://docs.opendata.aws/noaa-ghcn-pds/readme.html. 
+
+In attribute column, will see string of 3- or 4-comma separated values. If 4 are present, 4th is time of observation. First three (and in some cases only three present) are the M-, Q- and S-flags.
 
 ## M-FLAG
+
 MFLAG is the measurement flag. There are ten possible values:
 
  Blank = no measurement information applicable
@@ -38,6 +42,7 @@ MFLAG is the measurement flag. There are ten possible values:
  W = converted from 16-point WBAN code (for wind direction)
 
 ## Q-FLAG
+
 Q-FLAG is the measurement quality flag. There are fourteen possible values:
 
  Blank = did not fail any quality assurance check
@@ -57,6 +62,7 @@ Q-FLAG is the measurement quality flag. There are fourteen possible values:
  Z = flagged as a result of an official Datzilla Investigation
 
 ## S-FLAG
+
 S-FLAG is the source flag for the observation. There are twenty nine possible values (including blank, upper and lower case letters):
 
  Blank = No source (i.e., data value missing)
