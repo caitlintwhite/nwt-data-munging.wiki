@@ -1,3 +1,33 @@
+# notes from TK draft ppt manuscript/nwt renewal:
+
+Flag 1:
+ A - Data recorded at Target Station (see Source Station field for specific gauge information)
+ B - Data infilled using Method 1 with a p value <.05
+ C - Data infilled using Method 1 with a p value >.05
+ D - Data infilled using Method 2 with a p value <.05
+ E - Data infilled using Method 2 with a p value >.05
+
+Flag 2:
+ A - Daily value, not adjusted for any period total
+ B - Daily value, adjusted for period total as recorded by Belfort Recording Gauge: Shielded.
+ C - Daily value, adjusted for period total as recorded by US Weather Bureau Totalizing Gauge: Unshielded
+ D - Daily value, adjusted for period total as recorded by US Weather Bureau Totalizing Gauge: Shield-corrected
+ E - Daily value, adjusted for period total as recorded by Other Belfort Recording Gauge dataset - 1960: Different instrument & shield than in 'B'
+ F - Daily value, adjusted for period total as recorded by Other Belfort Recording Gauge dataset - 1964: Unshielded-period for gauge in 'B'
+ G - Period Total of zero recorded at Target Station, so all days in period given zero value
+ *H - Period Total recorded at Target Station divided by number of days in period 
+ **I - Daily value, entire period filled from same source station with non-zero PPT value during the period that has best pvalue/rsquared, and adjusted for period total as recorded by Belfort Recording Gauge: Shielded.
+ **J - Daily value, entire period filled from same source station with non-zero PPT value during the period that has best pvalue/rsquared, and adjusted for period total as recorded by US Weather Bureau Totalizing Gauge: Unshielded
+ **K - Daily value, entire period filled from same source station with non-zero PPT value during the period that has best pvalue/rsquared, and adjusted for period total as recorded by US Weather Bureau Totalizing Gauge: Shield-corrected
+ **L - Daily value, entire period filled from same source station with non-zero PPT value during the period that has best pvalue/rsquared, and adjusted for period total as recorded by Other Belfort Recording Gauge dataset - 1960: Different instrument & shield than in 'B'
+ **M - Daily value, entire period filled from same source station with non-zero PPT value during the period that has best pvalue/rsquared, and adjusted for period total as recorded by Other Belfort Recording Gauge dataset - 1964: Unshielded-period for gauge in 'B'
+ 
+ * occurs only when there are no valid, non-zero data from any of the source stations with which to infill and match the period total
+ ** these occur when the "best" infilled values for each day of a period are all zeros even though there is a non-zero total recorded for the period.
+
+
+
+
 # SNOTEL
 
 ## Quality Control flags included:
