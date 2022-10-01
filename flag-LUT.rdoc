@@ -46,8 +46,8 @@ Flag 3:
  B = DTR p<.05; 
  C = DTR 1 p>.05
 
-#*method 1 = seasonal, same-year regression infill (for temp, 14 days before and after target infill window)
-#*method 2 = multi-year (historic), same-day (+-3 days) regression infill
+#*method 2 = seasonal, same-year regression infill (for temp, 14 days before and after target infill window)
+#*method 1 = multi-year (historic), same-day (+-3 days) regression infill
 
 # *when a tmin or tmax is known (re: flag 2), TK used the predicted DTR and re-calculated tmean and calculated missing other temp val based on known val (i.e. he didn't use the predicted tmean when a tmax or tmin was known, even if r2 greater for tmean equation relative to dtr r2)  
 
